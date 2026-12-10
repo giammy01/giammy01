@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I like building projects: a reinforcement-learning scheduler that cuts energy use in Kubernetes clusters, a 2200 ELO chess engine, and small tools that automate the boring parts of everyday life.
+I like building random projects and small tools that automate the boring parts of everyday life.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
